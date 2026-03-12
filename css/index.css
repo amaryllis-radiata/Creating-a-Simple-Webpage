@@ -1,0 +1,77 @@
+.title {
+  font-family: cursive;
+  background-color: #125578;
+  background-size: 10px 5px;
+  border: 20px solid;
+  border-color: #ffffff;
+  text-decoration: solid;
+  color: #ffffff;
+  text-align: center;
+  margin: auto 0;
+  padding: 20px;
+}
+
+.contact-nav,
+.home-nav {
+  margin: auto 0;
+  padding: 2px;
+  text-align: center;
+  font-family: cursive;
+  border: 6px, 10px;
+  border-color: solid, #010203;
+  background-color: #9ed0e6;
+  text-decoration: solid;
+  transition-duration: 0.4ms #76b9d6;
+  max-width: 85px;
+}
+
+.contact-nav,
+.home-nav :hover {
+  cursor: pointer;
+}
+
+.story,
+.products {
+  font-family: cursive;
+  background-color: #1a709c;
+  background-size: 10px 5px;
+  border: 10px solid;
+  border-color: #ffffff;
+  text-decoration: solid;
+  color: #ffffff;
+  text-align: center;
+  margin: auto 0;
+  padding: 20px;
+  border-radius: 25px;
+}
+
+.story-mission,
+.products-services {
+  font-family: monaco;
+  background-color: #2d7da1;
+  opacity: 1;
+  background-size: 10px 5px;
+  border: 6px solid black;
+  border-color: #6dcce8;
+  text-decoration: solid;
+  color: black;
+  text-align: center;
+  margin: auto 0;
+  border: auto 0;
+  padding: 20px;
+  border-radius: 25px;
+}
+
+footer {
+  font-family: cursive;
+  background-color: #125578;
+  background-size: 5px 2px;
+  border: 5px solid;
+  border-color: #ffffff;
+  text-decoration: solid;
+  color: #ffffff;
+  text-align: center;
+  margin: auto 0;
+  padding: 10px;
+  border-radius: 25px;
+}

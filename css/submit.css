@@ -1,0 +1,14 @@
+.ty-t,
+.ty-c {
+  font-family: cursive;
+  background-color: #125578;
+  background-size: 10px 5px;
+  border: 20px solid;
+  border-color: #ffffff;
+  border-radius: 25px;
+  text-decoration: solid;
+  color: #ffffff;
+  text-align: center;
+  margin: auto 0;
+  padding: 20px;
+}

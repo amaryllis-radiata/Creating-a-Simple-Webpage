@@ -1,0 +1,44 @@
+body {
+  background: #99c7df;
+}
+
+.title {
+  font-family: cursive;
+  background-color: #125578;
+  background-size: 10px 5px;
+  border: 5px solid;
+  border-color: #ffffff;
+  text-decoration: solid;
+  color: #ffffff;
+  text-align: center;
+  margin: auto 0;
+  padding: 20px;
+}
+
+.empty-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: space-evenly;
+}
+
+.formt {
+  background: solid #2d7da1;
+  font-family: monaco;
+  background-size: 10px 5px;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  background: solid #2d7da1;
+  font-family: monaco;
+  background-size: 10px 5px;
+  text-decoration: solid;
+  color: black;
+  margin: auto 0;
+  padding: 20px;
+  border-radius: 25px;
+  max-width: fit-content;
+}
